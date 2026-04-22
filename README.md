@@ -1,13 +1,13 @@
-# ✈️ TravelAssist AI — MERN Stack Chatbot
+# 🚀 VoyagerAI — Travel assistant chatbot
 
-A production-ready AI travel assistant chatbot built with **MongoDB, Express, React, Node.js**. Helps users find holiday packages through a conversational interface.
+VoyagerAI is an AI-powered travel assistant (MERN stack) that helps users find holiday packages through a conversational interface. This repository contains the frontend (React) and backend (Node/Express + MongoDB), with optional LLM integration for richer replies.
 
 ---
 
 ## 🗂 Project Structure
 
 ```
-travelassist/
+voyagerai/
 ├── server/                    # Node.js + Express backend
 │   ├── controllers/
 │   │   ├── chatController.js  # Conversation state machine
@@ -78,7 +78,7 @@ npm install
 
 Edit `.env` if needed (defaults work for local MongoDB):
 ```env
-MONGO_URI=mongodb://localhost:27017/travelassist
+MONGO_URI=mongodb://localhost:27017/voyagerai
 PORT=5000
 ```
 
@@ -103,7 +103,7 @@ npm start       # without hot-reload
 
 You'll see:
 ```
-✅ MongoDB connected: mongodb://localhost:27017/travelassist
+✅ MongoDB connected: mongodb://localhost:27017/voyagerai
 🚀 Server running at http://localhost:5000
 ```
 

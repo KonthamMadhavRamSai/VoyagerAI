@@ -1,5 +1,5 @@
 {
-  "name": "travelassist-server",
+  "name": "voyagerai-server",
   "version": "1.0.0",
   "description": "TravelAssist AI chatbot backend",
   "main": "index.js",

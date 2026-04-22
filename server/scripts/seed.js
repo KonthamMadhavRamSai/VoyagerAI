@@ -42,7 +42,7 @@ const samplePackages = [
     perPersonPrice: 34000,
     sightseeingPlacesCovered: "Rumtek Monastery | Tsomgo Lake | Baba Mandir | MG Marg | Yumthang Valley | Zero Point | Tiger Hill | Batasia Loop | Tea Gardens | Peace Pagoda",
     cancellationRules: "Full refund if cancelled 45 days before. 25% deduction if 20-45 days. 50% deduction if 7-20 days. No refund within 7 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Himachal Serenity - Dharamshala & Dalhousie",
@@ -62,7 +62,7 @@ const samplePackages = [
     perPersonPrice: 14000,
     sightseeingPlacesCovered: "Namgyal Monastery | Dharamkot | Triund Trek | Bhagsu Waterfall | Tibetan Museum | Kalatop Wildlife Sanctuary | Chamera Lake | Khajjiar",
     cancellationRules: "Full refund 30 days before. 50% refund 15-30 days. No refund within 15 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Rajasthan Royal Heritage Tour",
@@ -82,7 +82,7 @@ const samplePackages = [
     perPersonPrice: 75000,
     sightseeingPlacesCovered: "Amber Fort | City Palace | Hawa Mahal | Jantar Mantar | Brahma Temple | Mehrangarh Fort | Jaswant Thada | City Palace Udaipur | Lake Pichola | Vintage Car Museum",
     cancellationRules: "Full refund 60 days before. 30% deduction 30-60 days. 60% deduction 15-30 days. No refund within 15 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Goa Beach Bliss - Sun, Sand & Spice",
@@ -102,7 +102,7 @@ const samplePackages = [
     perPersonPrice: 9000,
     sightseeingPlacesCovered: "Baga Beach | Calangute Beach | Fort Aguada | Basilica of Bom Jesus | Se Cathedral | Dona Paula | Palolem Beach | Dudhsagar Waterfalls | Spice Plantation Tour",
     cancellationRules: "Full refund 21 days before. 50% refund 7-21 days. No refund within 7 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Manali Snow Adventure Package",
@@ -122,7 +122,7 @@ const samplePackages = [
     perPersonPrice: 24000,
     sightseeingPlacesCovered: "Hadimba Temple | Old Manali | Vashisht Hot Springs | Rohtang Pass | Solang Valley | Beas River | Mall Road | Tibetan Monastery | Jogini Falls",
     cancellationRules: "Full refund 30 days before. 40% deduction 15-30 days. 70% deduction 7-15 days. No refund within 7 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Andaman Island Getaway",
@@ -142,7 +142,7 @@ const samplePackages = [
     perPersonPrice: 36000,
     sightseeingPlacesCovered: "Cellular Jail | Ross Island | Corbyn Cove Beach | Radhanagar Beach | Elephant Beach | Scuba Diving | Snorkeling | Glass Bottom Boat | Natural Bridge",
     cancellationRules: "Full refund 45 days before. 35% deduction 20-45 days. 60% deduction 10-20 days. No refund within 10 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Varanasi & Prayagraj Spiritual Journey",
@@ -162,7 +162,7 @@ const samplePackages = [
     perPersonPrice: 7000,
     sightseeingPlacesCovered: "Kashi Vishwanath Temple | Ganga Aarti | Dashashwamedh Ghat | Assi Ghat | Sarnath Buddhist Site | Ramnagar Fort | Triveni Sangam | Allahabad Fort | Anand Bhawan",
     cancellationRules: "Full refund 20 days before. 50% refund 10-20 days. No refund within 10 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Coorg Coffee Trail - Luxury Edition",
@@ -182,7 +182,7 @@ const samplePackages = [
     perPersonPrice: 60000,
     sightseeingPlacesCovered: "Abbey Falls | Raja's Seat | Namdroling Monastery | Dubare Elephant Camp | Coffee Plantation Tour | Mysore Palace | Chamundi Hills | Brindavan Gardens | Kabini Wildlife Safari",
     cancellationRules: "Full refund 60 days before. 25% deduction 30-60 days. 50% deduction 15-30 days. No refund within 15 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Rishikesh Yoga & Adventure Retreat",
@@ -202,7 +202,7 @@ const samplePackages = [
     perPersonPrice: 15000,
     sightseeingPlacesCovered: "Laxman Jhula | Ram Jhula | Triveni Ghat | White Water Rafting | Bungee Jumping | Beatles Ashram | Har Ki Pauri | Ganga Aarti | Rajaji National Park | Chilla Wildlife Sanctuary",
     cancellationRules: "Full refund 25 days before. 40% deduction 10-25 days. No refund within 10 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Ooty Hill Retreat",
@@ -222,7 +222,7 @@ const samplePackages = [
     perPersonPrice: 8000,
     sightseeingPlacesCovered: "Ooty Lake | Botanical Garden | Doddabetta Peak | Tea Factory | Dolphin's Nose | Coonoor View Point",
     cancellationRules: "Full refund 15 days before. No refund within 7 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Kodaikanal Nature Escape",
@@ -242,7 +242,7 @@ const samplePackages = [
     perPersonPrice: 11000,
     sightseeingPlacesCovered: "Kodai Lake | Coaker's Walk | Pillar Rocks | Bryant Park | Silver Cascade Falls | Green Valley View",
     cancellationRules: "Full refund 20 days before. 30% deduction 10-20 days.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Mysore Heritage Tour",
@@ -262,7 +262,7 @@ const samplePackages = [
     perPersonPrice: 6000,
     sightseeingPlacesCovered: "Mysore Palace | Chamundi Hills | Brindavan Gardens | Zoo | St. Philomena's Church",
     cancellationRules: "Full refund 10 days before.",
-    company: "TravelAssist",
+    company: "VoyagerAI",
   },
   {
     packageName: "Hyderabad City Explorer",

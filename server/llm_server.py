@@ -179,7 +179,7 @@ def generate():
     if session_id not in sessions or data.get("reset"):
         sessions[session_id] = new_state()
         opening = (
-            "Welcome to TravelAssist! 🌏 I'm here to help you find the perfect holiday package. "
+            "Welcome to VoyagerAI! 🌏 I'm here to help you find the perfect holiday package. "
             + ASKERS["destination"]({}))
         return jsonify({"reply": opening, "stage": "destination", "collected": {}, "done": False})
 
